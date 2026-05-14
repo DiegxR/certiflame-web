@@ -9,12 +9,25 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@heroui/react": "^3.0.3",
+    "@heroui/styles": "^3.0.3",
+    "@iconify/tailwind": "^1.2.0",
+    "axios": "^1.16.0",
+    "js-cookie": "^3.0.5",
+    "jsonwebtoken": "^9.0.3",
     "next": "16.2.3",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "react-hook-form": "^7.75.0",
+    "zod": "^4.4.3",
+    "zustand": "^5.0.13"
   },
   "devDependencies": {
+    "@iconify-icon/react": "^3.0.3",
+    "@iconify/json": "^2.2.472",
+    "@iconify/tailwind4": "^1.2.3",
     "@tailwindcss/postcss": "^4",
+    "@types/js-cookie": "^3.0.6",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",

@@ -1,5 +1,10 @@
 @import "tailwindcss";
-
+@plugin "@iconify/tailwind4";
+@plugin "@iconify/tailwind4" {
+  prefix: "iconify";
+  scale: 1.2;
+}
+@import "@heroui/styles"; 
 :root {
   --background: #ffffff;
   --foreground: #171717;
